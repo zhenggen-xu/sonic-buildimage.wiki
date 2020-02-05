@@ -27,7 +27,7 @@
 
 8.	[sonic-platform-common]: [sfputilbase | sfputilhelper] Add support of platform.json [#72](https://github.com/Azure/sonic-platform-common/pull/72) **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
-9.	[sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3911)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
+9.	[sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
  
 ## Backend:
 1.	[sonic-swss] Baseline DPB code to support breakout without dependencies. [#1112](https://github.com/Azure/sonic-swss/pull/1112) **In-review**. (Owner: Xu,  Review peer: Qi)
