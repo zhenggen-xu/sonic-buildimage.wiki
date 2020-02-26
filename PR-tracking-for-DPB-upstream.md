@@ -30,9 +30,9 @@
 9.	[sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
  
 ## Backend:
-1.	[sonic-swss] Baseline DPB code to support breakout without dependencies. [#1112](https://github.com/Azure/sonic-swss/pull/1112) **In-review**. (Owner: Xu,  Review peer: Qi)
+1.	[sonic-swss] Baseline DPB code to support breakout without dependencies. [#1112](https://github.com/Azure/sonic-swss/pull/1112) **Merged**. (Owner: Xu,  Review peer: Qi)
 
-2.	[sonic-swss] Portsyncd/Portmgrd logic merge, so only one daemon work on configDB changes.  [#1085](https://github.com/Azure/sonic-swss/pull/1085) **Rework**. (Owner: Xu,  Review peer: Qi)
+2.	[sonic-swss] Portsyncd/Portmgrd logic merge, so only one daemon work on configDB changes.  [#1085](https://github.com/Azure/sonic-swss/pull/1085) **Rework, De-prioritized**. (Owner: Xu,  Review peer: Qi)
 
 3.	[sonic-swss] Dependency infra changes for different features. [#1147](https://github.com/Azure/sonic-swss/pull/1147) **Rework**. (Owner: Vasant,  Review peer: TBD?)
 
