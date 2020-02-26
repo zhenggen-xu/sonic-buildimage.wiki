@@ -36,7 +36,7 @@
 
 3.	[sonic-swss] Dependency infra changes for different features. [#1147](https://github.com/Azure/sonic-swss/pull/1147) **Rework**. (Owner: Vasant,  Review peer: TBD?)
 
-4.	[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **Rework**. (Owner: Vasant,  Review peer: Danny)
+4.	[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **In-review**. (Owner: Vasant,  Review peer: Danny)
 
 5.	[sonic-swss] VLAN dependency handling. [#1150](https://github.com/Azure/sonic-swss/pull/1150)  **Rework, only need test code after 1147** (Owner: Vasant,  Review peer: TBD)
 
