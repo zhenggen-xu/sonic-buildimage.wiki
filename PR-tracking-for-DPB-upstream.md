@@ -34,7 +34,7 @@
 
 2.	[sonic-swss] Portsyncd/Portmgrd logic merge, so only one daemon work on configDB changes.  [#1085](https://github.com/Azure/sonic-swss/pull/1085) **Rework, De-prioritized**. (Owner: Xu,  Review peer: Qi)
 
-3.	[sonic-swss] Dependency infra changes for different features. [#1147](https://github.com/Azure/sonic-swss/pull/1147) **Rework**. (Owner: Vasant,  Review peer: TBD?)
+3.	[sonic-swss] Dependency infra changes for different features. [#1147](https://github.com/Azure/sonic-swss/pull/1147) **Rework** [Priv #23](https://github.com/zhenggen-xu/sonic-swss/pull/23). (Owner: Vasant,  Review peer: TBD?)
 
 4.	[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **In-review**. (Owner: Vasant,  Review peer: Danny)
 
