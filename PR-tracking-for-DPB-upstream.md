@@ -13,17 +13,17 @@
 ## CLI/platform.json support changes:
 1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
  
-2.	[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **In-review**.  (Owner: Sangita,  Review peer: Joe, Renuka) **-Rework is in progress**
+2.	[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **In-review**.  (Owner: Sangita,  Review peer: Joe, Renuka) 
 
 3. [sonic-utilities]: [sfputil] Add support of platform.json [#767](https://github.com/Azure/sonic-utilities/pull/767)  **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
-4.	[sonic-buildimage]: [cfg engine] Add support of platform.json.  [#3909](https://github.com/Azure/sonic-buildimage/pull/3909) **In-review**.  (Owner: Sangita,  Review peer: Joe)**-Rework is in progress**
+4.	[sonic-buildimage]: [cfg engine] Add support of platform.json.  [#3909](https://github.com/Azure/sonic-buildimage/pull/3909) **In-review**.  (Owner: Sangita,  Review peer: Joe)
  
 5.	[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **In-review**.  (Owner: Sangita, Review peer: Guohan) 
 
-6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **In-review**.  (Owner: Sangita, Review peer: Guohan) 
+6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **In-review**.  (Owner: Sangita, Review peer: Guohan) --Not Required after [PR #57](https://github.com/zhenggen-xu/sonic-buildimage/pull/57) merge
  
-7.	sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **In-review**.  (Owner: Sangita,  Review peer: Joe)**-Rework is in progress**
+7.	sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
 8.	[sonic-platform-common]: [sfputilbase | sfputilhelper] Add support of platform.json [#72](https://github.com/Azure/sonic-platform-common/pull/72) **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
