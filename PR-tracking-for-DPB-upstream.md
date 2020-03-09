@@ -46,4 +46,4 @@
 
 8. [sonic-mgmt] DPB Ansible tests for HW and KVM. **PR pending**. (Owner: Vasant,  Review peer: TBD)
 
-9.	[sonic-buildimage] On boarding Seastone.  **PR pending**. (Owner: Xu,  Review peer: TBD)
+9.	[sonic-buildimage] On boarding Seastone.  [#4235](https://github.com/Azure/sonic-buildimage/pull/4235). (Owner: Xu,  Review peer: TBD)
