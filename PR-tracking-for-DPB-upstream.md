@@ -42,8 +42,11 @@
 
 6.	[sonic-swss] Interfaces dependency handling: [private #18](https://github.com/zhenggen-xu/sonic-swss/pull/18)  **Rework, only need test code after 1219** (Owner: Ping,  Review peer: Guohan?)
 
-7.	[sonic-swss] DPB System vs test **PR pending**. (Owner: Vasant,  Review peer: TBD)
+7.      [sonic-swss] FDB flush when port operation down: [#885] (https://github.com/Azure/sonic-swss/pull/885) or [Priv #14] (https://github.com/zhenggen-xu/sonic-swss/pull/14/files)  In review.
+  
 
-8. [sonic-mgmt] DPB Ansible tests for HW and KVM. **PR pending**. (Owner: Vasant,  Review peer: TBD)
+8.	[sonic-swss] DPB System vs test **PR pending**. (Owner: Vasant,  Review peer: TBD)
 
-9.	[sonic-buildimage] On boarding Seastone.  [#4235](https://github.com/Azure/sonic-buildimage/pull/4235). (Owner: Xu,  Review peer: TBD)
+9. [sonic-mgmt] DPB Ansible tests for HW and KVM. **PR pending**. (Owner: Vasant,  Review peer: TBD)
+
+10.	[sonic-buildimage] On boarding Seastone.  [#4235](https://github.com/Azure/sonic-buildimage/pull/4235). (Owner: Xu,  Review peer: TBD)
