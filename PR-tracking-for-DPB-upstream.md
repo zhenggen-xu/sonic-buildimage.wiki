@@ -23,7 +23,7 @@
 
 6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **In-review**.  (Owner: Sangita, Review peer: Guohan) --Not Required after [PR #57](https://github.com/zhenggen-xu/sonic-buildimage/pull/57) merge
  
-7.	sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
+7.	[sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
 8.	[sonic-platform-common]: [sfputilbase | sfputilhelper] Add support of platform.json [#72](https://github.com/Azure/sonic-platform-common/pull/72) **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
@@ -42,8 +42,7 @@
 
 6.	[sonic-swss] Interfaces dependency handling: [private #18](https://github.com/zhenggen-xu/sonic-swss/pull/18)  **Rework, only need test code after 1219** (Owner: Ping,  Review peer: Guohan?)
 
-7.      [sonic-swss] FDB flush when port operation down: [#885] (https://github.com/Azure/sonic-swss/pull/885) or [Priv #14] (https://github.com/zhenggen-xu/sonic-swss/pull/14/files)  In review.
-  
+7.	[sonic-swss] FDB flush when port operation down: [#885](https://github.com/Azure/sonic-swss/pull/885) or [Priv #14](https://github.com/zhenggen-xu/sonic-swss/pull/14/files)  **In review**.
 
 8.	[sonic-swss] DPB System vs test **PR pending**. (Owner: Vasant,  Review peer: TBD)
 
