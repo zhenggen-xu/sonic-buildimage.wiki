@@ -29,7 +29,7 @@
 
 9.	[sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
 
-10.     [Show | Command Reference] Add Port breakout Show Command #859
+10.     [Show | Command Reference] Add Port breakout Show Command [#859]
 (https://github.com/Azure/sonic-utilities/pull/859) **In-review**.  (Owner: Sangita)
  
 ## Backend:
