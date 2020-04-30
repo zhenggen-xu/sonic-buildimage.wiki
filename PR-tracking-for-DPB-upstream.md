@@ -2,11 +2,11 @@
 ## Yang Model/Yang Lib/Port Class:
 1.	[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **In-review**. (Owner: Praveen,  Review peer: Renuka) 
 
-2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **In-review**. (Owner: Ping,  Review peer: Renuka)
+2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
 
-3.	[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **In-review**. (Owner: Praveen,  Review peer: Renuka), BRCM [#4001](https://github.com/Azure/sonic-buildimage/pull/4001)
+3.	[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **Merged**. (Owner: Praveen,  Review peer: Renuka), BRCM [#4001](https://github.com/Azure/sonic-buildimage/pull/4001)
 
-4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **In-review**.   (Owner: Praveen,  Review peer: Renuka)
+4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
 
 5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **In-review**. (Owner: Praveen,  Review peer: Renuka)
  
