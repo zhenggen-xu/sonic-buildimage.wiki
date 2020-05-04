@@ -4,7 +4,7 @@
 
 2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
 
-3.	[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **Merged**. (Owner: Praveen,  Review peer: Renuka), BRCM [#4001](https://github.com/Azure/sonic-buildimage/pull/4001)
+3.	[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **Merged**. (Owner: Praveen,  Review peer: Renuka)
 
 4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
 
