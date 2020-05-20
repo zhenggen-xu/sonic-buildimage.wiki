@@ -11,7 +11,7 @@
 5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **In-review**. (Owner: Praveen,  Review peer: Renuka) [Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]
  
 ## CLI/platform.json support changes:
-1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
+1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **Closed**.  (Owner: Sangita,  Review peer: Joe) -- not required after Guhan's [PR #4405](https://github.com/Azure/sonic-buildimage/pull/4405) got merged
  
 2.	[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **In-review**.  (Owner: Sangita,  Review peer: Joe, Renuka) 
 
@@ -21,7 +21,7 @@
  
 5.	[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **In-review**.  (Owner: Sangita, Review peer: Guohan) 
 
-6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **In-review**.  (Owner: Sangita, Review peer: Guohan) --Not Required after [PR #57](https://github.com/zhenggen-xu/sonic-buildimage/pull/57) merge
+6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **Closed**.  (Owner: Sangita, Review peer: Danny) -- Not Required after [PR #1112](https://github.com/Azure/sonic-swss/pull/1112) got merged.
  
 7.	[sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **In-review**.  (Owner: Sangita,  Review peer: Joe)
 
