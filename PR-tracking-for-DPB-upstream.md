@@ -1,14 +1,14 @@
 # PR tracking for DPB upstream 
 ## Yang Model/Yang Lib/Port Class:
-1.	[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **In-review**. (Owner: Praveen,  Review peer: Renuka) 
+1.	[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **Approved, not Merged**. (Owner: Praveen,  Review peer: Renuka) 
 
-2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
+2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Closed and Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
 
 3.	[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **Merged**. (Owner: Praveen,  Review peer: Renuka)
 
-4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
+4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Closed and Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
 
-5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **In-review**. (Owner: Praveen,  Review peer: Renuka) [Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]
+5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **In-review**. (Owner: Praveen,  Review peer: Joe, Renuka) [Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]
  
 ## CLI/platform.json support changes:
 1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **Closed**.  (Owner: Sangita,  Review peer: Joe) -- not required after Guhan's [PR #4405](https://github.com/Azure/sonic-buildimage/pull/4405) got merged
