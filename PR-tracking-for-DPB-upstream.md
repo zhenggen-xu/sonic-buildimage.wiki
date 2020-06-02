@@ -1,6 +1,6 @@
 # PR tracking for DPB upstream 
 ## Yang Model/Yang Lib/Port Class:
-1.	[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **Approved, not Merged**. (Owner: Praveen,  Review peer: Renuka) 
+1.	[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **Merged**. (Owner: Praveen,  Review peer: Renuka) 
 
 2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Closed and Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
 
