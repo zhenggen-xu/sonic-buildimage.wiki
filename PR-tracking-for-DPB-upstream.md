@@ -40,15 +40,15 @@
 
 2.	[sonic-swss] Portsyncd/Portmgrd logic merge, so only one daemon work on configDB changes.  [#1085](https://github.com/Azure/sonic-swss/pull/1085) **Rework, De-prioritized**. (Owner: Xu,  Review peer: Qi)
 
-3.	[sonic-swss] Dependency infra changes for different features. [#1219](https://github.com/Azure/sonic-swss/pull/1219). (Owner: Vasant,  Review peer: TBD?)
+3.	[sonic-swss] Dependency infra changes for different features. [#1219](https://github.com/Azure/sonic-swss/pull/1219). **Merged** (Owner: Vasant,  Review peer: TBD?)
 
-4.	[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **In-review**. (Owner: Vasant,  Review peer: Danny)
+4.	[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **Merged**. (Owner: Vasant,  Review peer: Danny)
 
 5.	[sonic-swss] VLAN dependency handling. [#1150](https://github.com/Azure/sonic-swss/pull/1150)  **Rework, only need test code after 1219** (Owner: Vasant,  Review peer: TBD)
 
 6.	[sonic-swss] Interfaces dependency handling: [private #18](https://github.com/zhenggen-xu/sonic-swss/pull/18)  **Rework, only need test code after 1219** (Owner: Ping,  Review peer: Guohan?)
 
-7.	[sonic-swss] FDB flush when port operation down: [Priv #14](https://github.com/zhenggen-xu/sonic-swss/pull/14/files) (if this one is merged [#885](https://github.com/Azure/sonic-swss/pull/885) ) **In review**.
+7.	[sonic-swss] FDB flush when port operation down: [Priv #14](https://github.com/zhenggen-xu/sonic-swss/pull/14/files) (if this one is merged [#885](https://github.com/Azure/sonic-swss/pull/885) ) **Merged**.
 
 8.	[sonic-swss] DPB System vs test **PR pending**. (Owner: Vasant,  Review peer: TBD)
 
