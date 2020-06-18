@@ -2,11 +2,11 @@
 ## Yang Model/Yang Lib/Port Class:
 1.	~[sonic-buildimage]: Basic build infra for sonic-yang-mgmt package. [#3861](https://github.com/Azure/sonic-buildimage/pull/3861) **Merged**. (Owner: Praveen,  Review peer: Renuka)~
 
-2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Closed and Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
+> 2.	[sonic-buildimage] libyang python APIs.  [#3874](https://github.com/Azure/sonic-buildimage/pull/3874)   **Closed and Merged in PR 3861**. (Owner: Ping,  Review peer: Renuka)
 
 3.	~[sonic-buildimage]: First version of yang models for Port, VLan, Interface, PortChannel and ACL including testing. [#3730](https://github.com/Azure/sonic-buildimage/pull/3730) **Merged**. (Owner: Praveen,  Review peer: Renuka)~
 
-4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Closed and Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
+> 4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Closed and Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
 
 5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **Approved**. (Owner: Praveen,  Review peer: Joe, Renuka)
 
@@ -15,7 +15,7 @@
      [Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]
  
 ## CLI/platform.json support changes:
-1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **Closed**.  (Owner: Sangita,  Review peer: Joe) -- not required after Guhan's [PR #4405](https://github.com/Azure/sonic-buildimage/pull/4405) got merged
+> 1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **Closed**.  (Owner: Sangita,  Review peer: Joe) -- not required after Guhan's [PR #4405](https://github.com/Azure/sonic-buildimage/pull/4405) got merged
  
 2.	[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **In-review**.  (Owner: Sangita,  Review peer: Joe) 
 
@@ -25,7 +25,7 @@
  
 5.	[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **Approved**.  (Owner: Sangita, Review peer: Danny) 
 
-6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **Closed**.  (Owner: Sangita, Review peer: Danny) -- Not Required after [PR #1112](https://github.com/Azure/sonic-swss/pull/1112) got merged.
+> 6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **Closed**.  (Owner: Sangita, Review peer: Danny) -- Not Required after [PR #1112](https://github.com/Azure/sonic-swss/pull/1112) got merged.
  
 7.	~[sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **Merged**.  (Owner: Sangita,  Review peer: Joe)~
 
@@ -44,7 +44,7 @@
 
 4.	~[sonic-swss] ACL dependency handling. [#1148](https://github.com/Azure/sonic-swss/pull/1148) **Merged**. (Owner: Vasant,  Review peer: Danny)~
 
-5.	[sonic-swss] VLAN dependency handling. [#1150](https://github.com/Azure/sonic-swss/pull/1150)  **Rework, only need test code after 1219** (Owner: Vasant,  Review peer: TBD)
+>5.	[sonic-swss] VLAN dependency handling. [#1150](https://github.com/Azure/sonic-swss/pull/1150)  **closed** (Owner: Vasant,  Review peer: TBD) 
 
 6.	[sonic-swss] Interfaces dependency handling: [private #18](https://github.com/zhenggen-xu/sonic-swss/pull/18)  **Rework, only need test code after 1219** (Owner: Ping,  Review peer: Guohan?)
 
