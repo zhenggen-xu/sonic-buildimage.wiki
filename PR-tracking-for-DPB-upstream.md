@@ -19,19 +19,19 @@
  
 2.	[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **In-review**.  (Owner: Sangita,  Review peer: Joe, Renuka) 
 
-3. [sonic-utilities]: [sfputil] Add support of platform.json [#767](https://github.com/Azure/sonic-utilities/pull/767)  **Approved**.  (Owner: Sangita,  Review peer: Joe)
+3. [sonic-utilities]: [sfputil] Add support of platform.json [#767](https://github.com/Azure/sonic-utilities/pull/767)  **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
 4.	[sonic-buildimage]: [cfg engine] Add support of platform.json.  [#3909](https://github.com/Azure/sonic-buildimage/pull/3909) **Approved**.  (Owner: Sangita,  Review peer: Joe)
  
-5.	[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **Approved**.  (Owner: Sangita, Review peer: Danny) 
+5.	[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **Merged**.  (Owner: Sangita, Review peer: Danny) 
 
 6.	[sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **Closed**.  (Owner: Sangita, Review peer: Danny) -- Not Required after [PR #1112](https://github.com/Azure/sonic-swss/pull/1112) got merged.
  
-7.	[sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
+7.	[sonic-buildimage]: [test] Adding platform.json configuration file test [#3911](https://github.com/Azure/sonic-buildimage/pull/3911)   **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
-8.	[sonic-platform-common]: [sfputilbase | sfputilhelper] Add support of platform.json [#72](https://github.com/Azure/sonic-platform-common/pull/72) **Approved**.  (Owner: Sangita,  Review peer: Joe)
+8.	[sonic-platform-common]: [sfputilbase | sfputilhelper] Add support of platform.json [#72](https://github.com/Azure/sonic-platform-common/pull/72) **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
-9. [sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Approved**.  (Owner: Sangita,  Review peer: Joe)
+9. [sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
 10. [Show | Command Reference]: Add Port breakout Show Command [#859](https://github.com/Azure/sonic-utilities/pull/859) **Approved**.  (Owner: Sangita, Review peer: Joe)
 
