@@ -10,18 +10,17 @@
 
 5.	[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **Merged**. (Owner: Praveen,  Review peer: Joe, Renuka)
 
-     **[Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]**
  
 ## CLI/platform.json support changes:
 1.	[sonic-buildimage]: Click Upgrade to 7.0.0 [#3907](https://github.com/Azure/sonic-buildimage/pull/3907)   **Closed**.  (Owner: Sangita,  Review peer: Joe) -- not required after Guhan's [PR #4405](https://github.com/Azure/sonic-buildimage/pull/4405) got merged
  
-2. 	**[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **Approved**.  (Owner: Sangita,  Review peer: Joe) **
+2. 	**[sonic-utilities]: Implementation of Breakout Cli Command.  [#766](https://github.com/Azure/sonic-utilities/pull/766)  **Approved**.  (Owner: Sangita,  Review peer: Joe)**
 
 3. [sonic-utilities]: [sfputil] Add support of platform.json [#767](https://github.com/Azure/sonic-utilities/pull/767)  **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
 4. 	[buildImage] Add support of platform.json parsing to portconfig.py file [#3909](https://github.com/Azure/sonic-buildimage/pull/3909) **Merged**.  (Owner: Sangita,  Review peer: Joe)
  
-5. 	**[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **Approved**.  (Owner: Sangita, Review peer: Danny) **
+5. 	**[sonic-buildimage]: DPB Breakout Cli Test with proper setup  [#3910](https://github.com/Azure/sonic-buildimage/pull/3910) **Approved**.  (Owner: Sangita, Review peer: Danny)**
 
 6. [sonic-swss]: Changing the DPB fixure to get breakout cfg table [#1511](https://github.com/Azure/sonic-swss/pull/1151) **Closed**.  (Owner: Sangita, Review peer: Danny) -- Not Required after [PR #1112](https://github.com/Azure/sonic-swss/pull/1112) got merged.
  
@@ -31,7 +30,7 @@
 
 9. [sonic-buildimage]: Disable sonic-platform-common Test during build [#3912](https://github.com/Azure/sonic-buildimage/pull/3912)   **Merged**.  (Owner: Sangita,  Review peer: Joe)
 
-10. **[Show | Command Reference]: Add Port breakout Show Command [#859](https://github.com/Azure/sonic-utilities/pull/859) **Merged**.  (Owner: Sangita, Review peer: Joe)**
+10. [Show | Command Reference]: Add Port breakout Show Command [#859](https://github.com/Azure/sonic-utilities/pull/859) **Merged**.  (Owner: Sangita, Review peer: Joe)
 
 ## Backend:
 1.	[sonic-swss] Baseline DPB code to support breakout without dependencies. [#1112](https://github.com/Azure/sonic-swss/pull/1112) **Merged**. (Owner: Xu,  Review peer: Qi)
