@@ -8,9 +8,7 @@
 
 4.	[sonic-buildimage]: Extend sonic yang class to support cropping, transalation, reverse translation of Config DB. [#3891](https://github.com/Azure/sonic-buildimage/pull/3891) **Closed and Merged in PR 3861**.   (Owner: Praveen,  Review peer: Renuka)
 
-5.	**[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **Approved**. (Owner: Praveen,  Review peer: Joe, Renuka)**
-
-     **Test PR: https://github.com/Azure/sonic-utilities/pull/947**
+5.	**[sonic-utilities]: Class in sonic_util config for Config Validation, Delete Ports, Add Ports. [#765](https://github.com/Azure/sonic-utilities/pull/765) **Merged**. (Owner: Praveen,  Review peer: Joe, Renuka)**
 
      **[Config lock PR: https://github.com/Azure/sonic-utilities/pull/857]**
  
